@@ -1,6 +1,6 @@
-# 👻 UnknowmGhost (The Metadata Hunter)
+# 👻 UnknownGhost (The Metadata Hunter)
 
-`UnknowmGhost` is a powerful OSINT tool designed to extract hidden **Metadata (EXIF data)** from images. It reveals the "Ghost Data" hidden within files, making it a must-have for digital forensics and privacy audits.
+`UnknownGhost` is a powerful OSINT tool designed to extract hidden **Metadata (EXIF data)** from images. It reveals the "Ghost Data" hidden within files, making it a must-have for digital forensics and privacy audits.
 
 ---
 
